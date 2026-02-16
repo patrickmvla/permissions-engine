@@ -1,0 +1,4 @@
+{
+	"extends": "../../tsconfig.json",
+	"include": ["unit", "integration", "e2e", "helpers"]
+}

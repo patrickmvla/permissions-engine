@@ -1,0 +1,15 @@
+{
+	"name": "@permissions-engine/tests",
+	"version": "0.0.1",
+	"type": "module",
+	"dependencies": {
+		"@permissions-engine/shared": "workspace:*",
+		"@permissions-engine/engine": "workspace:*",
+		"@permissions-engine/auth": "workspace:*",
+		"@permissions-engine/api": "workspace:*"
+	},
+	"devDependencies": {
+		"@types/bun": "catalog:",
+		"typescript": "catalog:"
+	}
+}

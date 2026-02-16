@@ -1,0 +1,14 @@
+{
+	"name": "@permissions-engine/auth",
+	"version": "0.0.1",
+	"module": "src/index.ts",
+	"type": "module",
+	"dependencies": {
+		"@permissions-engine/shared": "workspace:*",
+		"@permissions-engine/engine": "workspace:*"
+	},
+	"devDependencies": {
+		"@types/bun": "catalog:",
+		"typescript": "catalog:"
+	}
+}
