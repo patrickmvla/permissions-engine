@@ -8,7 +8,9 @@
 		"catalog": {
 			"@biomejs/biome": "2.4.2",
 			"@types/bun": "latest",
-			"typescript": "^5"
+			"typescript": "^5",
+			"ulidx": "^2",
+			"zod": "^4"
 		}
 	},
 	"scripts": {
